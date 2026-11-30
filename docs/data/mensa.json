@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:43:38+00:00",
+ "generated": "2026-11-30T23:28:10+00:00",
  "demo": false,
  "locations": [
   {
@@ -888,7 +888,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Geröstete Maultaschen mit Ei und Gemüse",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 4.8,
@@ -1049,7 +1049,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Kohlroulade mit Speck-Rahmsoße, Petersilienkartoffeln",
-       "info": "Bestellen Sie hier",
+       "info": "Bestellen Sie hier bis 9:00 Uhr",
        "kind": "main",
        "prices": {
         "student": 4.8,
