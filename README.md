@@ -36,7 +36,10 @@ Ab dann aktualisiert sich alles automatisch an jedem Werktag morgens und vormitt
 
 Antippen der Nachricht öffnet das komplette Ranking.
 
-**Tipp für Samsung:** Damit die Nachricht zuverlässig ankommt, in den Handy-Einstellungen **Akku → Hintergrund-Nutzungslimits** prüfen, dass ntfy *nicht* unter „Apps im Tiefschlaf“ steht. In der ntfy-App kannst du den Kanal außerdem auf „Sofortige Zustellung“ stellen.
+**Nachricht kommt nur, wenn du die App öffnest?** Dann darf ntfy keine Mitteilungen zeigen.
+- **iPhone/iPad:** Einstellungen → Mitteilungen → ntfy → **Mitteilungen erlauben** an, dazu Sperrbildschirm, Mitteilungszentrale und Banner.
+- **Samsung:** Einstellungen → Apps → ntfy → Benachrichtigungen an. Außerdem in den Handy-Einstellungen **Akku → Hintergrund-Nutzungslimits** prüfen, dass ntfy *nicht* unter „Apps im Tiefschlaf“ steht.
+- **Android:** In der ntfy-App kannst du den Kanal außerdem auf „Sofortige Zustellung“ stellen.
 
 **Optional anpassen** (Settings → Secrets and variables → Actions → Reiter **Variables** → New repository variable):
 
@@ -47,7 +50,7 @@ Antippen der Nachricht öffnet das komplette Ranking.
 | `MENSA_ERNAEHRUNG` | `alle`, `vegetarisch`, `vegan` | `alle` |
 | `MENSA_PREISGRUPPE` | `student`, `staff`, `guest` | `student` |
 
-Zur Uhrzeit: GitHub startet geplante Läufe oft 5–30 Minuten verspätet. Die Nachricht kommt also meist zwischen 11:20 und 11:50 Uhr, rechtzeitig zur Mensa-Öffnung um 11:45 Uhr. Kommt ein Lauf erst nach 12 Uhr dran, fällt der Push an dem Tag aus, damit du keine veraltete Nachricht kriegst.
+Zur Uhrzeit: GitHub startet geplante Läufe oft Stunden zu spät (teils erst abends). Deshalb wird die Nachricht nicht beim Lauf gesendet, sondern **im Voraus bei ntfy für 11:20 Uhr eingeplant** (bis zu 3 Tage vorher). ntfy stellt sie dann pünktlich zu, egal wann GitHub gelaufen ist. Welche Tage schon eingeplant sind, steht in `state/push_geplant.json`, so kommt jede Nachricht nur einmal. Ändert die Mensa den Plan kurzfristig, zeigt die Nachricht noch den alten Stand – die Webseite ist immer aktuell.
 
 ### Seite als App installieren
 

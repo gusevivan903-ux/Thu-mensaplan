@@ -12,10 +12,17 @@ Einstellungen über Umgebungsvariablen (in GitHub: Settings → Secrets and vari
   MENSA_PREISGRUPPE (Variable)  student | staff | guest             Standard: student
   PAGES_URL         Link, der beim Antippen geöffnet wird (setzt der Workflow automatisch)
 
+Wie der Mittags-Push funktioniert:
+  GitHub startet geplante Läufe oft viele Stunden zu spät. Deshalb wird nicht "jetzt" gesendet,
+  sondern jede Nachricht im Voraus bei ntfy für 11:20 Uhr (Berlin) des jeweiligen Tages eingeplant
+  (ntfy hält sie bis zu 3 Tage zurück und stellt sie pünktlich zu). Welche Tage schon eingeplant
+  sind, steht in state/push_geplant.json – so kommt jede Nachricht nur einmal.
+
 Aufruf:
-  python scraper/notify.py --dry-run --date 2026-10-19     # nur anzeigen, nichts senden
+  python scraper/notify.py                                  # kommende Werktage einplanen (macht der Workflow)
+  python scraper/notify.py --dry-run                        # nur anzeigen, was eingeplant würde
+  python scraper/notify.py --dry-run --date 2026-10-19      # Nachricht für einen Tag anzeigen
   python scraper/notify.py --force                          # sofort senden (Test)
-  python scraper/notify.py                                  # sendet nur zwischen 11:00 und 11:59 Uhr (Berlin)
 """
 from __future__ import annotations
 
@@ -24,6 +31,7 @@ import datetime as dt
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -35,7 +43,10 @@ PRESETS = {
     "pleite": (70, 20, 10),
     "gesund": (15, 30, 55),
 }
-SEND_WINDOW = (11, 0, 11, 59)  # Stunde/Minute von – bis (Berlin)
+PUSH_TIME = dt.time(11, 20)              # Zustellzeit (Berlin)
+HORIZON = dt.timedelta(hours=70)         # ntfy.sh plant max. 3 Tage im Voraus
+MIN_LEAD = dt.timedelta(minutes=3)       # zu knapp davor -> nicht mehr einplanen
+STATE_FILE = Path("state/push_geplant.json")
 
 
 # ------------------------------------------------------------ Bewertung (wie index.html)
@@ -163,7 +174,8 @@ def build_message(data: dict, day: dt.date, loc_keys: list[str], weights, group:
 
 
 # ------------------------------------------------------------ Senden
-def send_ntfy(topic: str, title: str, message: str, click: str | None, server: str) -> None:
+def send_ntfy(topic: str, title: str, message: str, click: str | None, server: str,
+              deliver_at: dt.datetime | None = None) -> None:
     import requests
 
     payload = {
@@ -171,40 +183,121 @@ def send_ntfy(topic: str, title: str, message: str, click: str | None, server: s
         "title": title,
         "message": message,
         "tags": ["fork_and_knife"],
-        "priority": 3,
+        "priority": 4,  # "hoch": Banner/Ton auch bei gesperrtem Handy
     }
     if click:
         payload["click"] = click
         payload["actions"] = [{"action": "view", "label": "Ranking öffnen", "url": click}]
+    if deliver_at is not None:
+        payload["delay"] = str(int(deliver_at.timestamp()))  # Unix-Zeit -> ntfy stellt dann zu
     r = requests.post(server.rstrip("/") + "/", data=json.dumps(payload).encode("utf-8"),
                       headers={"Content-Type": "application/json"}, timeout=20)
     r.raise_for_status()
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="docs/data/mensa.json")
-    ap.add_argument("--date", help="Tag YYYY-MM-DD (Standard: heute, Berlin)")
-    ap.add_argument("--dry-run", action="store_true", help="Nur anzeigen, nicht senden")
-    ap.add_argument("--force", action="store_true", help="Zeitfenster ignorieren")
-    args = ap.parse_args()
-
-    now = dt.datetime.now(BERLIN)
-    if not (args.force or args.dry_run):
-        h1, m1, h2, m2 = SEND_WINDOW
-        if not ((now.hour, now.minute) >= (h1, m1) and (now.hour, now.minute) <= (h2, m2)):
-            print(f"Jetzt ist {now:%H:%M} Uhr in Berlin – außerhalb des Sendefensters, keine Push-Nachricht.")
-            return 0
-
-    day = dt.date.fromisoformat(args.date) if args.date else now.date()
+def settings() -> tuple[list[str], tuple[int, int, int], str, str]:
     standort = os.environ.get("MENSA_STANDORT", "prittwitz").strip().lower() or "prittwitz"
     loc_keys = ["prittwitz", "eselsberg"] if standort == "beide" else [standort]
     preset = os.environ.get("MENSA_PRESET", "ausgewogen").strip().lower() or "ausgewogen"
     weights = PRESETS.get(preset, PRESETS["ausgewogen"])
     group = os.environ.get("MENSA_PREISGRUPPE", "student").strip().lower() or "student"
     diet = os.environ.get("MENSA_ERNAEHRUNG", "alle").strip().lower() or "alle"
+    return loc_keys, weights, group, diet
 
+
+def load_state() -> set[str]:
+    try:
+        return set(json.loads(STATE_FILE.read_text(encoding="utf-8")).get("geplant", []))
+    except (FileNotFoundError, ValueError):
+        return set()
+
+
+def save_state(done: set[str], today: dt.date) -> bool:
+    keep = sorted(d for d in done if dt.date.fromisoformat(d) >= today - dt.timedelta(days=14))
+    new = json.dumps({"geplant": keep}, indent=1) + "\n"
+    old = STATE_FILE.read_text(encoding="utf-8") if STATE_FILE.exists() else ""
+    if new == old:
+        return False
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(new, encoding="utf-8")
+    return True
+
+
+def commit_state() -> None:
+    """Im GitHub-Workflow: Zustandsdatei committen, damit der nächste Lauf weiß, was schon eingeplant ist."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    cmds = [
+        ["git", "config", "user.name", "mensa-bot"],
+        ["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"],
+        ["git", "add", str(STATE_FILE)],
+        ["git", "commit", "-q", "-m", "Mittags-Push eingeplant"],
+        ["git", "push", "-q", "origin", "HEAD"],
+    ]
+    for c in cmds:
+        r = subprocess.run(c, capture_output=True, text=True)
+        if r.returncode != 0:
+            print(f"[warn] {' '.join(c)}: {r.stderr.strip() or r.stdout.strip()}", file=sys.stderr)
+            return
+
+
+def plan_pushes(data: dict, now: dt.datetime, dry_run: bool) -> int:
+    loc_keys, weights, group, diet = settings()
+    done = load_state()
+    dates = sorted({d["date"] for l in data.get("locations", []) for d in l.get("days", []) if d.get("items")})
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic and not dry_run:
+        print("Kein NTFY_TOPIC gesetzt – Push übersprungen. (Secret in GitHub anlegen, siehe README)", file=sys.stderr)
+        return 0
+
+    planned = 0
+    for ds in dates:
+        day = dt.date.fromisoformat(ds)
+        if day.weekday() >= 5 or ds in done:
+            continue
+        deliver = dt.datetime.combine(day, PUSH_TIME, tzinfo=BERLIN)
+        lead = deliver - now
+        if lead < MIN_LEAD or lead > HORIZON:
+            continue
+        built = build_message(data, day, loc_keys, weights, group, diet)
+        if built is None:
+            continue
+        title, message = built
+        print(f"--- {day:%a %d.%m.} um {PUSH_TIME:%H:%M} Uhr ---\nTITEL: {title}\n{message}")
+        if not dry_run:
+            send_ntfy(topic, title, message, os.environ.get("PAGES_URL") or None,
+                      os.environ.get("NTFY_SERVER", "https://ntfy.sh"), deliver_at=deliver)
+            done.add(ds)
+        planned += 1
+
+    if planned == 0:
+        print("Nichts neu einzuplanen (schon eingeplant, Wochenende oder noch kein Plan).")
+    elif not dry_run:
+        print(f"{planned} Push-Nachricht(en) bei ntfy eingeplant ✔")
+    if not dry_run and save_state(done, now.date()):
+        commit_state()
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", default="docs/data/mensa.json")
+    ap.add_argument("--date", help="Tag YYYY-MM-DD (nur mit --dry-run oder --force)")
+    ap.add_argument("--dry-run", action="store_true", help="Nur anzeigen, nicht senden")
+    ap.add_argument("--force", action="store_true", help="Sofort senden (Test)")
+    ap.add_argument("--now", help="Zeitpunkt simulieren, z. B. 2026-11-27T19:30 (zum Testen)")
+    args = ap.parse_args()
+
+    now = (dt.datetime.fromisoformat(args.now).replace(tzinfo=BERLIN) if args.now
+           else dt.datetime.now(BERLIN))
     data = json.loads(Path(args.data).read_text(encoding="utf-8"))
+
+    if not args.force and not args.date:
+        return plan_pushes(data, now, args.dry_run)
+
+    # Einzelner Tag: --dry-run --date … (anzeigen) oder --force (Test sofort senden)
+    loc_keys, weights, group, diet = settings()
+    day = dt.date.fromisoformat(args.date) if args.date else now.date()
     built = build_message(data, day, loc_keys, weights, group, diet)
     if built is None and args.force:
         # Test-Push am Wochenende o. Ä.: nächsten Tag mit Speiseplan nehmen (sonst den letzten)
@@ -221,7 +314,6 @@ def main() -> int:
     title, message = built
     if data.get("demo"):
         message += "\n\n(Demo-Daten – echter Plan folgt nach dem ersten Abruf)"
-
     print("TITEL:", title)
     print(message)
     if args.dry_run:
