@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:11:41+00:00",
+ "generated": "2026-12-02T07:03:57+00:00",
  "demo": false,
  "locations": [
   {
@@ -445,7 +445,7 @@
       },
       {
        "category": "Dessert",
-       "name": "Cheescake Dessert mit Oreo-Brösel",
+       "name": "Cheesecake Dessert mit Oreo-Brösel",
        "info": "",
        "kind": "side",
        "prices": {
