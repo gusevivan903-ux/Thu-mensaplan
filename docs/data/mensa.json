@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:28:10+00:00",
+ "generated": "2026-12-02T00:11:41+00:00",
  "demo": false,
  "locations": [
   {
@@ -1049,7 +1049,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Kohlroulade mit Speck-Rahmsoße, Petersilienkartoffeln",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 4.8,
@@ -1210,7 +1210,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Putenrahmgeschnetzeltes mit Waldpilzen und Semmelknödel",
-       "info": "Bestellen Sie hier",
+       "info": "Bestellen Sie hier bis 9:00 Uhr",
        "kind": "main",
        "prices": {
         "student": 5.3,
