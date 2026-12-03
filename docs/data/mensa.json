@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:28:49+00:00",
+ "generated": "2026-12-03T11:45:43+00:00",
  "demo": false,
  "locations": [
   {
@@ -546,6 +546,40 @@
        ],
        "allergens": [
         "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Gebackenes Schollenfilet mit Kräuter-Mayonnaise, Salzkartoffeln",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.6,
+        "staff": 8.15,
+        "guest": 10.65
+       },
+       "nutrition": {
+        "kcal": 1175.0,
+        "protein": 32.0,
+        "fat": 82.7,
+        "satFat": 6.9,
+        "carbs": 75.0,
+        "sugar": 7.1,
+        "salt": 3.8
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "1",
+        "3",
+        "5",
+        "14",
+        "24",
+        "27",
+        "30",
+        "35",
         "34W"
        ]
       },
@@ -1334,6 +1368,40 @@
        ]
       },
       {
+       "category": "Fleisch + Fisch",
+       "name": "Gebackenes Schollenfilet mit Kräuter-Mayonnaise, Salzkartoffeln",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "kind": "main",
+       "prices": {
+        "student": 5.6,
+        "staff": 8.15,
+        "guest": 10.65
+       },
+       "nutrition": {
+        "kcal": 1175.0,
+        "protein": 32.0,
+        "fat": 82.7,
+        "satFat": 6.9,
+        "carbs": 75.0,
+        "sugar": 7.1,
+        "salt": 3.8
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "1",
+        "3",
+        "5",
+        "14",
+        "24",
+        "27",
+        "30",
+        "35",
+        "34W"
+       ]
+      },
+      {
        "category": "Dessert",
        "name": "Mousse au Chokolate mit Schokostreusel, vegan",
        "info": "",
@@ -1541,7 +1609,7 @@
   }
  ],
  "stats": {
-  "items": 57,
+  "items": 59,
   "errors": 0
  }
 }
