@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:14:18+00:00",
+ "generated": "2026-12-04T18:09:06+00:00",
  "demo": false,
  "locations": [
   {
@@ -2320,7 +2320,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Schweineschnitzel mit Pommes frites",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 4.9,
