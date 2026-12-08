@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:52:48+00:00",
+ "generated": "2026-12-08T17:01:51+00:00",
  "demo": false,
  "locations": [
   {
@@ -541,9 +541,9 @@
         "guest": 10.75
        },
        "nutrition": {
-        "kcal": 821.0,
-        "protein": 29.1,
-        "fat": 54.8,
+        "kcal": 823.0,
+        "protein": 29.3,
+        "fat": 55.0,
         "satFat": 4.6,
         "carbs": 53.8,
         "sugar": 8.2,
@@ -1016,7 +1016,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Rindergulasch nach ungarischer Art mit Knöpflespätzle",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.35,
@@ -1334,9 +1334,9 @@
         "guest": 10.75
        },
        "nutrition": {
-        "kcal": 821.0,
-        "protein": 29.1,
-        "fat": 54.8,
+        "kcal": 823.0,
+        "protein": 29.3,
+        "fat": 55.0,
         "satFat": 4.6,
         "carbs": 53.8,
         "sugar": 8.2,
