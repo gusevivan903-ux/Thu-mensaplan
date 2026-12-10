@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:58:13+00:00",
+ "generated": "2026-12-10T21:13:13+00:00",
  "demo": false,
  "locations": [
   {
@@ -564,7 +564,7 @@
       },
       {
        "category": "Specials",
-       "name": "Leberkäse mit Kartoffel-Gurkensalat Bratensoße und Zwiebeln",
+       "name": "Leberkäse mit Bratensoße, Kartoffel-Gurkensalat",
        "info": "",
        "kind": "main",
        "prices": {
@@ -1326,7 +1326,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Backfisch mit Kartoffel-Gurken-Salat, hausgemachte Remoulade",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.65,
