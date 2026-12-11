@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:37:55+00:00",
+ "generated": "2026-12-11T22:16:51+00:00",
  "demo": false,
  "locations": [
   {
@@ -668,7 +668,7 @@
      "items": [
       {
        "category": "Vegan",
-       "name": "Bunte Quinoa-Kichererbsen-Pfanne mit Pastinaken, Kürbis, Bohnen und Erbsen",
+       "name": "Bunte Quinoa-Kichererbsen-Pfanne mit buntem Gemüse",
        "info": "",
        "kind": "main",
        "prices": {
@@ -2300,7 +2300,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Gebackenes Putenschnitzel mit Country Cubes",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.35,
