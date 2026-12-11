@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:13:13+00:00",
+ "generated": "2026-12-11T02:45:09+00:00",
  "demo": false,
  "locations": [
   {
@@ -791,6 +791,823 @@
        "allergens": []
       }
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Albondigas - spanische Weizen-Hack-Bällchen in Tomatenschmorsoße und Baguette",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.1,
+        "staff": 5.95,
+        "guest": 7.8
+       },
+       "nutrition": {
+        "kcal": 679.0,
+        "protein": 26.5,
+        "fat": 32.8,
+        "satFat": 6.1,
+        "carbs": 66.9,
+        "sugar": 19.2,
+        "salt": 8.6
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "5",
+        "27",
+        "30",
+        "34W",
+        "34G"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Maultaschen-Spinat-Auflauf",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.9,
+        "staff": 5.7,
+        "guest": 7.45
+       },
+       "nutrition": {
+        "kcal": 681.0,
+        "protein": 25.0,
+        "fat": 37.2,
+        "satFat": 14.4,
+        "carbs": 56.3,
+        "sugar": 11.6,
+        "salt": 7.7
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Rotes Thai Curry mit Rind- und Hähnchenstreifen auf Basmatireis",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.1,
+        "staff": 7.4,
+        "guest": 9.7
+       },
+       "nutrition": {
+        "kcal": 590.0,
+        "protein": 32.8,
+        "fat": 14.4,
+        "satFat": 9.3,
+        "carbs": 75.6,
+        "sugar": 6.5,
+        "salt": 1.8
+       },
+       "tags": [
+        "Geflügel",
+        "Rind"
+       ],
+       "allergens": [
+        "13",
+        "23"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Karamellpudding mit Krokantstreusel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 336.0,
+        "protein": 5.0,
+        "fat": 19.3,
+        "satFat": 11.5,
+        "carbs": 35.8,
+        "sugar": 31.8,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "25H"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Stracciatellaquark mit Schokoladenraspel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 146.0,
+        "protein": 5.1,
+        "fat": 5.8,
+        "satFat": 3.5,
+        "carbs": 21.7,
+        "sugar": 19.8,
+        "salt": 0.2
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Gefüllte Paprikaschote mit würzigem Linsen-Reis, dazu eine feine Currysoße",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.2,
+        "staff": 6.1,
+        "guest": 8.0
+       },
+       "nutrition": {
+        "kcal": 591.0,
+        "protein": 22.0,
+        "fat": 26.3,
+        "satFat": 7.7,
+        "carbs": 66.3,
+        "sugar": 13.5,
+        "salt": 5.2
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "5",
+        "22",
+        "26",
+        "27",
+        "30",
+        "34W"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Kartoffelgratin mit Rosenkohl und Mandelstiften",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.05,
+        "staff": 5.9,
+        "guest": 7.7
+       },
+       "nutrition": {
+        "kcal": 660.0,
+        "protein": 22.2,
+        "fat": 37.9,
+        "satFat": 13.4,
+        "carbs": 52.2,
+        "sugar": 9.4,
+        "salt": 5.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "25Mn"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Putengeschnetzeltes in bunter Pfefferrahmsoße mit Knöpflespätzle",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 756.0,
+        "protein": 49.2,
+        "fat": 29.2,
+        "satFat": 9.8,
+        "carbs": 71.8,
+        "sugar": 9.5,
+        "salt": 5.3
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Schokoladenpudding Schwarzwälder Art",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 260.0,
+        "protein": 3.7,
+        "fat": 15.1,
+        "satFat": 9.5,
+        "carbs": 27.0,
+        "sugar": 21.2,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Fruchtquark",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 145.0,
+        "protein": 8.8,
+        "fat": 2.9,
+        "satFat": 1.8,
+        "carbs": 19.0,
+        "sugar": 18.5,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Waldpilzgulasch mit Rotkohl, Kartoffelknödel und Preisebeerbirne, Schokocreme mit Zimt-Sauerkirschen",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.6,
+        "staff": 6.7,
+        "guest": 8.75
+       },
+       "nutrition": {
+        "kcal": 731.0,
+        "protein": 13.7,
+        "fat": 19.8,
+        "satFat": 10.3,
+        "carbs": 113.5,
+        "sugar": 46.0,
+        "salt": 5.8
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "2",
+        "3",
+        "23",
+        "26",
+        "29",
+        "30",
+        "34W",
+        "34H"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Soja Gyros mit Paprikareis, hausgemachtem Zaziki, Weißkrautsalat",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.9,
+        "staff": 5.7,
+        "guest": 7.45
+       },
+       "nutrition": {
+        "kcal": 702.0,
+        "protein": 26.9,
+        "fat": 36.5,
+        "satFat": 5.7,
+        "carbs": 62.8,
+        "sugar": 22.3,
+        "salt": 4.6
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "3",
+        "4",
+        "9",
+        "23",
+        "24"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Hirschrahmgulasch mit Rotkohl, Kartoffelknödel und Preiselbeerbirne, Zimtstern Eis",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.95,
+        "staff": 8.65,
+        "guest": 11.35
+       },
+       "nutrition": {
+        "kcal": 860.0,
+        "protein": 36.0,
+        "fat": 27.4,
+        "satFat": 19.3,
+        "carbs": 109.8,
+        "sugar": 45.9,
+        "salt": 6.1
+       },
+       "tags": [
+        "Wild"
+       ],
+       "allergens": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "23",
+        "24",
+        "30",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Bayrische Creme mit Heidelbeeren",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 167.0,
+        "protein": 2.6,
+        "fat": 11.1,
+        "satFat": 6.7,
+        "carbs": 14.4,
+        "sugar": 12.9,
+        "salt": 0.1
+       },
+       "tags": [],
+       "allergens": [
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Vanille-Schokopudding",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 194.0,
+        "protein": 0.0,
+        "fat": 9.2,
+        "satFat": 6.0,
+        "carbs": 23.3,
+        "sugar": 17.3,
+        "salt": 0.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Falafel-Bällchen mit fruchtigem Tomaten-Bulgur, veganer Sour Cream Minz-Dip",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.45,
+        "staff": 6.5,
+        "guest": 8.5
+       },
+       "nutrition": {
+        "kcal": 834.0,
+        "protein": 20.1,
+        "fat": 36.8,
+        "satFat": 3.7,
+        "carbs": 99.5,
+        "sugar": 16.6,
+        "salt": 5.2
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "34W",
+        "34H"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Pasta mit Waldpilzragout",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.35,
+        "staff": 4.9,
+        "guest": 6.4
+       },
+       "nutrition": {
+        "kcal": 649.0,
+        "protein": 22.3,
+        "fat": 16.0,
+        "satFat": 6.9,
+        "carbs": 99.4,
+        "sugar": 8.1,
+        "salt": 2.9
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Butt in Petersilienpanade mit Rote Beete-Meerrettichsoße, Salzkartoffeln",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 523.0,
+        "protein": 28.2,
+        "fat": 21.4,
+        "satFat": 5.0,
+        "carbs": 64.7,
+        "sugar": 8.4,
+        "salt": 3.4
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "3",
+        "5",
+        "24",
+        "30",
+        "35",
+        "34W"
+       ]
+      },
+      {
+       "category": "Specials",
+       "name": "Feuerwurst im Baguette",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.5,
+        "staff": 6.55,
+        "guest": 8.55
+       },
+       "nutrition": {
+        "kcal": 638.0,
+        "protein": 28.2,
+        "fat": 24.5,
+        "satFat": 9.1,
+        "carbs": 73.6,
+        "sugar": 1.5,
+        "salt": 5.3
+       },
+       "tags": [
+        "Rind"
+       ],
+       "allergens": [
+        "2",
+        "3",
+        "8",
+        "9",
+        "14",
+        "24",
+        "27",
+        "34W",
+        "34G"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Creme Tiramisu mit Löffelbisquit",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 131.0,
+        "protein": 2.3,
+        "fat": 2.8,
+        "satFat": 1.4,
+        "carbs": 23.3,
+        "sugar": 16.8,
+        "salt": 0.2
+       },
+       "tags": [],
+       "allergens": [
+        "14",
+        "18R",
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Apfelkuchen Dessert mit Krokant",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 215.0,
+        "protein": 0.0,
+        "fat": 8.1,
+        "satFat": 5.0,
+        "carbs": 31.1,
+        "sugar": 28.1,
+        "salt": 0.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "25H"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Zartweizenragout mit Gemüse der Saison",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.1,
+        "staff": 4.5,
+        "guest": 5.9
+       },
+       "nutrition": {
+        "kcal": 557.0,
+        "protein": 14.6,
+        "fat": 15.9,
+        "satFat": 1.7,
+        "carbs": 84.6,
+        "sugar": 11.5,
+        "salt": 7.5
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "23",
+        "34W"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Schwäbische Krautspätzle nach Hausfrauenart",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.35,
+        "staff": 4.9,
+        "guest": 6.4
+       },
+       "nutrition": {
+        "kcal": 657.0,
+        "protein": 19.9,
+        "fat": 21.7,
+        "satFat": 4.7,
+        "carbs": 90.6,
+        "sugar": 15.9,
+        "salt": 9.8
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Hähnchen-Cordon bleu mit Geflügelsoße, dazu Kartoffelrösti",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.6,
+        "staff": 8.15,
+        "guest": 10.65
+       },
+       "nutrition": {
+        "kcal": 1061.0,
+        "protein": 42.2,
+        "fat": 55.7,
+        "satFat": 8.6,
+        "carbs": 95.3,
+        "sugar": 5.3,
+        "salt": 8.9
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "2",
+        "3",
+        "8",
+        "14",
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Panna Cotta mit Schokosahne",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 119.0,
+        "protein": 1.3,
+        "fat": 9.9,
+        "satFat": 6.3,
+        "carbs": 6.5,
+        "sugar": 5.7,
+        "salt": 0.0
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "2",
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
     }
    ]
   },
@@ -1326,7 +2143,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Backfisch mit Kartoffel-Gurken-Salat, hausgemachte Remoulade",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 5.65,
@@ -1483,7 +2300,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Gebackenes Putenschnitzel mit Country Cubes",
-       "info": "Bestellen Sie hier",
+       "info": "Bestellen Sie hier bis 9:00 Uhr",
        "kind": "main",
        "prices": {
         "student": 5.35,
@@ -1551,12 +2368,795 @@
        "allergens": []
       }
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Albondigas - spanische Weizen-Hack-Bällchen in Tomatenschmorsoße und Baguette",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.1,
+        "staff": 5.95,
+        "guest": 7.8
+       },
+       "nutrition": {
+        "kcal": 694.0,
+        "protein": 27.1,
+        "fat": 32.9,
+        "satFat": 6.1,
+        "carbs": 69.4,
+        "sugar": 19.7,
+        "salt": 8.6
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "5",
+        "27",
+        "30",
+        "34W",
+        "34G"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Maultaschen-Spinat-Auflauf",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.9,
+        "staff": 5.7,
+        "guest": 7.45
+       },
+       "nutrition": {
+        "kcal": 686.0,
+        "protein": 25.2,
+        "fat": 37.3,
+        "satFat": 14.4,
+        "carbs": 57.0,
+        "sugar": 11.6,
+        "salt": 7.7
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Rotes Thai Curry mit Rind- und Hähnchenstreifen auf Basmatireis",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.1,
+        "staff": 7.4,
+        "guest": 9.7
+       },
+       "nutrition": {
+        "kcal": 590.0,
+        "protein": 32.8,
+        "fat": 14.4,
+        "satFat": 9.3,
+        "carbs": 75.6,
+        "sugar": 6.5,
+        "salt": 1.8
+       },
+       "tags": [
+        "Geflügel",
+        "Rind"
+       ],
+       "allergens": [
+        "13",
+        "23"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Karamellpudding mit Krokantstreusel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 336.0,
+        "protein": 5.0,
+        "fat": 19.3,
+        "satFat": 11.5,
+        "carbs": 35.8,
+        "sugar": 31.8,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "25H"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Stracciatellaquark mit Schokoladenraspel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 146.0,
+        "protein": 5.1,
+        "fat": 5.8,
+        "satFat": 3.5,
+        "carbs": 21.7,
+        "sugar": 19.8,
+        "salt": 0.2
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Gefüllte Paprikaschote mit würzigem Linsen-Reis, dazu eine feine Currysoße",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.2,
+        "staff": 6.1,
+        "guest": 8.0
+       },
+       "nutrition": {
+        "kcal": 593.0,
+        "protein": 22.1,
+        "fat": 26.6,
+        "satFat": 7.7,
+        "carbs": 66.7,
+        "sugar": 13.5,
+        "salt": 5.2
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "5",
+        "22",
+        "26",
+        "27",
+        "30",
+        "34W"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Kartoffelgratin mit Rosenkohl und Mandelstiften",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.05,
+        "staff": 5.9,
+        "guest": 7.7
+       },
+       "nutrition": {
+        "kcal": 660.0,
+        "protein": 22.2,
+        "fat": 37.9,
+        "satFat": 13.4,
+        "carbs": 52.2,
+        "sugar": 9.4,
+        "salt": 5.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "25Mn"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Putengeschnetzeltes in bunter Pfefferrahmsoße mit Knöpflespätzle",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 756.0,
+        "protein": 49.2,
+        "fat": 29.2,
+        "satFat": 9.8,
+        "carbs": 71.8,
+        "sugar": 9.5,
+        "salt": 5.3
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "14",
+        "24",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Schokoladenpudding Schwarzwälder Art",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 260.0,
+        "protein": 3.7,
+        "fat": 15.1,
+        "satFat": 9.5,
+        "carbs": 27.0,
+        "sugar": 21.2,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Fruchtquark",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 145.0,
+        "protein": 8.8,
+        "fat": 2.9,
+        "satFat": 1.8,
+        "carbs": 19.0,
+        "sugar": 18.5,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Waldpilzgulasch mit Rotkohl, Kartoffelknödel und Preisebeerbirne, Schokocreme mit Zimt-Sauerkirschen",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.6,
+        "staff": 6.7,
+        "guest": 8.75
+       },
+       "nutrition": {
+        "kcal": 733.0,
+        "protein": 13.7,
+        "fat": 19.8,
+        "satFat": 10.3,
+        "carbs": 113.9,
+        "sugar": 46.0,
+        "salt": 5.8
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "2",
+        "3",
+        "23",
+        "26",
+        "29",
+        "30",
+        "34W",
+        "34H"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Soja Gyros mit Paprikareis, hausgemachtem Zaziki, Weißkrautsalat",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.9,
+        "staff": 5.7,
+        "guest": 7.45
+       },
+       "nutrition": {
+        "kcal": 702.0,
+        "protein": 26.9,
+        "fat": 36.5,
+        "satFat": 5.7,
+        "carbs": 62.8,
+        "sugar": 22.3,
+        "salt": 5.6
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "3",
+        "4",
+        "9",
+        "23",
+        "24"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Hirschrahmgulasch mit Rotkohl, Kartoffelknödel und Preiselbeerbirne, Zimtstern Eis",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.95,
+        "staff": 8.65,
+        "guest": 11.35
+       },
+       "nutrition": {
+        "kcal": 860.0,
+        "protein": 36.0,
+        "fat": 27.4,
+        "satFat": 19.3,
+        "carbs": 109.8,
+        "sugar": 45.9,
+        "salt": 6.1
+       },
+       "tags": [
+        "Wild"
+       ],
+       "allergens": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "23",
+        "24",
+        "30",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Bayrische Creme mit Heidelbeeren",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 167.0,
+        "protein": 2.6,
+        "fat": 11.1,
+        "satFat": 6.7,
+        "carbs": 14.4,
+        "sugar": 12.9,
+        "salt": 0.1
+       },
+       "tags": [],
+       "allergens": [
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Vanille-Schokopudding",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 194.0,
+        "protein": 0.0,
+        "fat": 9.2,
+        "satFat": 6.0,
+        "carbs": 23.3,
+        "sugar": 17.3,
+        "salt": 0.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Falafel-Bällchen mit fruchtigem Tomaten-Bulgur, veganer Sour Cream Minz-Dip",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.45,
+        "staff": 6.5,
+        "guest": 8.5
+       },
+       "nutrition": {
+        "kcal": 835.0,
+        "protein": 20.1,
+        "fat": 36.8,
+        "satFat": 3.7,
+        "carbs": 99.9,
+        "sugar": 16.4,
+        "salt": 4.9
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "34W",
+        "34H"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Pasta mit Waldpilzragout",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.35,
+        "staff": 4.9,
+        "guest": 6.4
+       },
+       "nutrition": {
+        "kcal": 649.0,
+        "protein": 22.3,
+        "fat": 16.0,
+        "satFat": 6.9,
+        "carbs": 99.4,
+        "sugar": 8.1,
+        "salt": 2.9
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Butt in Petersilienpanade mit Rote Beete-Meerrettichsoße, Salzkartoffeln",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 523.0,
+        "protein": 28.2,
+        "fat": 21.4,
+        "satFat": 5.0,
+        "carbs": 64.7,
+        "sugar": 8.4,
+        "salt": 3.4
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "3",
+        "5",
+        "24",
+        "30",
+        "35",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Creme Tiramisu mit Löffelbisquit",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 131.0,
+        "protein": 2.3,
+        "fat": 2.8,
+        "satFat": 1.4,
+        "carbs": 23.3,
+        "sugar": 16.8,
+        "salt": 0.2
+       },
+       "tags": [],
+       "allergens": [
+        "14",
+        "18R",
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Apfelkuchen Dessert mit Krokant",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 215.0,
+        "protein": 0.0,
+        "fat": 8.1,
+        "satFat": 5.0,
+        "carbs": 31.1,
+        "sugar": 28.1,
+        "salt": 0.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24",
+        "25H"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Zartweizenragout mit Gemüse der Saison",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.1,
+        "staff": 4.5,
+        "guest": 5.9
+       },
+       "nutrition": {
+        "kcal": 558.0,
+        "protein": 14.7,
+        "fat": 15.9,
+        "satFat": 1.7,
+        "carbs": 84.7,
+        "sugar": 11.4,
+        "salt": 7.4
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "23",
+        "34W"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Schwäbische Krautspätzle nach Hausfrauenart",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.35,
+        "staff": 4.9,
+        "guest": 6.4
+       },
+       "nutrition": {
+        "kcal": 658.0,
+        "protein": 20.0,
+        "fat": 21.7,
+        "satFat": 4.8,
+        "carbs": 90.7,
+        "sugar": 15.9,
+        "salt": 9.6
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "14",
+        "26",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Hähnchen-Cordon bleu mit Geflügelsoße, dazu Kartoffelrösti",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.6,
+        "staff": 8.15,
+        "guest": 10.65
+       },
+       "nutrition": {
+        "kcal": 1061.0,
+        "protein": 42.2,
+        "fat": 55.7,
+        "satFat": 8.6,
+        "carbs": 95.3,
+        "sugar": 5.3,
+        "salt": 8.9
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "2",
+        "3",
+        "8",
+        "14",
+        "24",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Panna Cotta mit Schokosahne",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 119.0,
+        "protein": 1.3,
+        "fat": 9.9,
+        "satFat": 6.3,
+        "carbs": 6.5,
+        "sugar": 5.7,
+        "salt": 0.0
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "2",
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
     }
    ]
   }
  ],
  "stats": {
-  "items": 59,
+  "items": 118,
   "errors": 0
  }
 }
