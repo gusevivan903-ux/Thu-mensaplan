@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:16:51+00:00",
+ "generated": "2026-12-12T02:37:08+00:00",
  "demo": false,
  "locations": [
   {
@@ -2300,7 +2300,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Gebackenes Putenschnitzel mit Country Cubes",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 5.35,
