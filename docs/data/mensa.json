@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:47:24+00:00",
+ "generated": "2026-12-16T16:14:40+00:00",
  "demo": false,
  "locations": [
   {
@@ -383,9 +383,9 @@
         "protein": 26.9,
         "fat": 36.5,
         "satFat": 5.7,
-        "carbs": 62.8,
-        "sugar": 22.3,
-        "salt": 4.6
+        "carbs": 62.9,
+        "sugar": 22.4,
+        "salt": 5.0
        },
        "tags": [
         "vegetarisch"
@@ -433,31 +433,6 @@
       },
       {
        "category": "Dessert",
-       "name": "Bayrische Creme mit Heidelbeeren",
-       "info": "",
-       "kind": "side",
-       "prices": {
-        "student": 1.2,
-        "staff": 1.75,
-        "guest": 2.3
-       },
-       "nutrition": {
-        "kcal": 167.0,
-        "protein": 2.6,
-        "fat": 11.1,
-        "satFat": 6.7,
-        "carbs": 14.4,
-        "sugar": 12.9,
-        "salt": 0.1
-       },
-       "tags": [],
-       "allergens": [
-        "18R",
-        "24"
-       ]
-      },
-      {
-       "category": "Dessert",
        "name": "Vanille-Schokopudding",
        "info": "",
        "kind": "side",
@@ -467,19 +442,20 @@
         "guest": 1.9
        },
        "nutrition": {
-        "kcal": 194.0,
+        "kcal": 172.0,
         "protein": 0.0,
-        "fat": 9.2,
-        "satFat": 6.0,
-        "carbs": 23.3,
-        "sugar": 17.3,
+        "fat": 8.0,
+        "satFat": 5.9,
+        "carbs": 21.5,
+        "sugar": 13.7,
         "salt": 0.0
        },
        "tags": [
         "vegetarisch"
        ],
        "allergens": [
-        "24"
+        "24",
+        "34H"
        ]
       },
       {
@@ -1225,7 +1201,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Hirschrahmgulasch mit Rotkohl, Kartoffelknödel und Preiselbeerbirne, Zimtstern Eis",
-       "info": "Bestellen Sie hier bis 9:00 Uhr",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.95,
@@ -1257,31 +1233,6 @@
       },
       {
        "category": "Dessert",
-       "name": "Bayrische Creme mit Heidelbeeren",
-       "info": "",
-       "kind": "side",
-       "prices": {
-        "student": 1.2,
-        "staff": 1.75,
-        "guest": 2.3
-       },
-       "nutrition": {
-        "kcal": 167.0,
-        "protein": 2.6,
-        "fat": 11.1,
-        "satFat": 6.7,
-        "carbs": 14.4,
-        "sugar": 12.9,
-        "salt": 0.1
-       },
-       "tags": [],
-       "allergens": [
-        "18R",
-        "24"
-       ]
-      },
-      {
-       "category": "Dessert",
        "name": "Vanille-Schokopudding",
        "info": "",
        "kind": "side",
@@ -1291,19 +1242,20 @@
         "guest": 1.9
        },
        "nutrition": {
-        "kcal": 194.0,
+        "kcal": 172.0,
         "protein": 0.0,
-        "fat": 9.2,
-        "satFat": 6.0,
-        "carbs": 23.3,
-        "sugar": 17.3,
+        "fat": 8.0,
+        "satFat": 5.9,
+        "carbs": 21.5,
+        "sugar": 13.7,
         "salt": 0.0
        },
        "tags": [
         "vegetarisch"
        ],
        "allergens": [
-        "24"
+        "24",
+        "34H"
        ]
       },
       {
@@ -1618,7 +1570,7 @@
   }
  ],
  "stats": {
-  "items": 59,
+  "items": 57,
   "errors": 0
  }
 }
