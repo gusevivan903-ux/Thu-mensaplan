@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:57:25+00:00",
+ "generated": "2026-12-17T11:51:39+00:00",
  "demo": false,
  "locations": [
   {
@@ -635,20 +635,19 @@
         "guest": 1.9
        },
        "nutrition": {
-        "kcal": 215.0,
-        "protein": 0.0,
-        "fat": 8.1,
-        "satFat": 5.0,
-        "carbs": 31.1,
-        "sugar": 28.1,
-        "salt": 0.0
+        "kcal": 197.0,
+        "protein": 3.8,
+        "fat": 7.7,
+        "satFat": 5.1,
+        "carbs": 27.6,
+        "sugar": 24.6,
+        "salt": 0.2
        },
        "tags": [
         "vegetarisch"
        ],
        "allergens": [
-        "24",
-        "25H"
+        "24"
        ]
       },
       {
@@ -1201,7 +1200,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Hirschrahmgulasch mit Rotkohl, Kartoffelknödel und Preiselbeerbirne, Zimtstern Eis",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 5.95,
@@ -1335,7 +1334,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Butt in Petersilienpanade mit Rote Beete-Meerrettichsoße, Salzkartoffeln",
-       "info": "Bestellen Sie hier",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.35,
@@ -1401,20 +1400,19 @@
         "guest": 1.9
        },
        "nutrition": {
-        "kcal": 215.0,
+        "kcal": 192.0,
         "protein": 0.0,
-        "fat": 8.1,
+        "fat": 7.5,
         "satFat": 5.0,
-        "carbs": 31.1,
-        "sugar": 28.1,
+        "carbs": 27.0,
+        "sugar": 24.0,
         "salt": 0.0
        },
        "tags": [
         "vegetarisch"
        ],
        "allergens": [
-        "24",
-        "25H"
+        "24"
        ]
       },
       {
