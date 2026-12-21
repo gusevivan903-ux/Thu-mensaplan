@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:26:27+00:00",
+ "generated": "2026-12-21T19:14:18+00:00",
  "demo": false,
  "locations": [
   {
@@ -77,13 +77,13 @@
         "guest": 8.0
        },
        "nutrition": {
-        "kcal": 694.0,
+        "kcal": 692.0,
         "protein": 19.3,
         "fat": 21.2,
         "satFat": 5.1,
-        "carbs": 101.0,
-        "sugar": 18.3,
-        "salt": 4.0
+        "carbs": 100.7,
+        "sugar": 18.2,
+        "salt": 3.8
        },
        "tags": [
         "Schwein"
@@ -140,11 +140,11 @@
        },
        "nutrition": {
         "kcal": 267.0,
-        "protein": 4.8,
+        "protein": 4.9,
         "fat": 14.8,
         "satFat": 9.3,
-        "carbs": 28.4,
-        "sugar": 22.4,
+        "carbs": 28.3,
+        "sugar": 22.3,
         "salt": 0.3
        },
        "tags": [
@@ -517,11 +517,11 @@
        "nutrition": {
         "kcal": 740.0,
         "protein": 25.4,
-        "fat": 20.6,
+        "fat": 20.5,
         "satFat": 2.6,
-        "carbs": 103.7,
-        "sugar": 13.5,
-        "salt": 2.6
+        "carbs": 103.6,
+        "sugar": 13.6,
+        "salt": 2.7
        },
        "tags": [
         "vegan",
@@ -571,13 +571,13 @@
         "guest": 8.0
        },
        "nutrition": {
-        "kcal": 694.0,
-        "protein": 19.3,
+        "kcal": 688.0,
+        "protein": 19.2,
         "fat": 21.2,
         "satFat": 5.1,
-        "carbs": 101.0,
-        "sugar": 18.3,
-        "salt": 4.0
+        "carbs": 99.9,
+        "sugar": 17.9,
+        "salt": 3.4
        },
        "tags": [
         "Schwein"
