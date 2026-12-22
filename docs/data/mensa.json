@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:54:55+00:00",
+ "generated": "2026-12-22T16:58:33+00:00",
  "demo": false,
  "locations": [
   {
@@ -269,13 +269,13 @@
         "guest": 8.95
        },
        "nutrition": {
-        "kcal": 673.0,
-        "protein": 30.7,
-        "fat": 42.4,
+        "kcal": 676.0,
+        "protein": 30.8,
+        "fat": 42.6,
         "satFat": 16.3,
-        "carbs": 39.2,
+        "carbs": 39.5,
         "sugar": 8.7,
-        "salt": 2.4
+        "salt": 2.5
        },
        "tags": [
         "Schwein"
@@ -705,13 +705,13 @@
         "guest": 6.2
        },
        "nutrition": {
-        "kcal": 436.0,
-        "protein": 12.3,
-        "fat": 16.3,
+        "kcal": 438.0,
+        "protein": 12.4,
+        "fat": 16.4,
         "satFat": 6.1,
-        "carbs": 76.7,
-        "sugar": 3.5,
-        "salt": 3.2
+        "carbs": 77.0,
+        "sugar": 3.7,
+        "salt": 2.9
        },
        "tags": [
         "vegan",
@@ -734,13 +734,13 @@
         "guest": 7.9
        },
        "nutrition": {
-        "kcal": 646.0,
-        "protein": 22.6,
-        "fat": 17.5,
+        "kcal": 649.0,
+        "protein": 22.7,
+        "fat": 17.6,
         "satFat": 7.2,
-        "carbs": 93.7,
+        "carbs": 93.9,
         "sugar": 14.4,
-        "salt": 5.6
+        "salt": 5.7
        },
        "tags": [
         "vegetarisch"
@@ -763,13 +763,13 @@
         "guest": 8.95
        },
        "nutrition": {
-        "kcal": 673.0,
-        "protein": 30.7,
-        "fat": 42.4,
-        "satFat": 16.3,
-        "carbs": 39.2,
-        "sugar": 8.7,
-        "salt": 2.4
+        "kcal": 693.0,
+        "protein": 31.1,
+        "fat": 43.5,
+        "satFat": 16.4,
+        "carbs": 41.3,
+        "sugar": 9.2,
+        "salt": 3.4
        },
        "tags": [
         "Schwein"
@@ -792,12 +792,12 @@
         "guest": 2.3
        },
        "nutrition": {
-        "kcal": 112.0,
-        "protein": 0.8,
+        "kcal": 101.0,
+        "protein": 0.7,
         "fat": 0.6,
         "satFat": 0.1,
-        "carbs": 25.0,
-        "sugar": 24.8,
+        "carbs": 22.5,
+        "sugar": 22.3,
         "salt": 0.1
        },
        "tags": [
