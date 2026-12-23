@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:36:15+00:00",
+ "generated": "2026-12-23T12:35:52+00:00",
  "demo": false,
  "locations": [
   {
@@ -399,12 +399,12 @@
         "guest": 7.55
        },
        "nutrition": {
-        "kcal": 773.0,
-        "protein": 43.2,
-        "fat": 19.1,
+        "kcal": 778.0,
+        "protein": 43.4,
+        "fat": 19.3,
         "satFat": 8.0,
-        "carbs": 97.6,
-        "sugar": 19.0,
+        "carbs": 98.0,
+        "sugar": 19.1,
         "salt": 4.9
        },
        "tags": [
@@ -413,6 +413,7 @@
        "allergens": [
         "14",
         "24",
+        "26",
         "34W"
        ]
       },
@@ -755,7 +756,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Szegediner Gulasch Salzkartoffeln",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 4.7,
@@ -913,7 +914,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Maispouladenbrust mit Schmorgemüse provence dazu Kräuterreis",
-       "info": "Bestellen Sie hier",
+       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
        "kind": "main",
        "prices": {
         "student": 5.75,
