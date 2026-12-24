@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:26:56+00:00",
+ "generated": "2026-12-24T12:44:11+00:00",
  "demo": false,
  "locations": [
   {
@@ -914,7 +914,7 @@
       {
        "category": "Fleisch + Fisch",
        "name": "Maispouladenbrust mit Schmorgemüse provence dazu Kräuterreis",
-       "info": "Vorbestellung ist bis 9.00 Uhr möglich",
+       "info": "",
        "kind": "main",
        "prices": {
         "student": 5.75,
