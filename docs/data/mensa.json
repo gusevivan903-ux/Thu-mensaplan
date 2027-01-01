@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:57:42+00:00",
+ "generated": "2027-01-01T13:53:17+00:00",
  "demo": false,
  "locations": [
   {
@@ -26,6 +26,303 @@
     {
      "date": "2027-01-01",
      "items": []
+    },
+    {
+     "date": "2027-01-04",
+     "items": []
+    },
+    {
+     "date": "2027-01-05",
+     "items": []
+    },
+    {
+     "date": "2027-01-06",
+     "items": []
+    },
+    {
+     "date": "2027-01-07",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Sri-Lanka-Curry-Bowl mit roten Linsen, Gemüse, Kokosmilch und Basmatireis",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.3,
+        "staff": 4.8,
+        "guest": 6.3
+       },
+       "nutrition": {
+        "kcal": 596.0,
+        "protein": 21.8,
+        "fat": 9.6,
+        "satFat": 3.7,
+        "carbs": 89.9,
+        "sugar": 9.4,
+        "salt": 1.4
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "23"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Rote Beete-Gnocchi-Pfanne mit Zucchini, Champignons, Kirschtomaten und Frischkäse",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.1,
+        "staff": 5.95,
+        "guest": 7.8
+       },
+       "nutrition": {
+        "kcal": 657.0,
+        "protein": 13.6,
+        "fat": 17.2,
+        "satFat": 8.6,
+        "carbs": 106.0,
+        "sugar": 16.3,
+        "salt": 5.4
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Backfisch mit Kartoffel-Gurken-Salat, hausgemachte Remoulade",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.65,
+        "staff": 8.2,
+        "guest": 10.75
+       },
+       "nutrition": {
+        "kcal": 798.0,
+        "protein": 27.2,
+        "fat": 55.2,
+        "satFat": 4.8,
+        "carbs": 49.3,
+        "sugar": 8.8,
+        "salt": 6.0
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "2",
+        "9",
+        "14",
+        "24",
+        "27",
+        "35",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Mousse Vanille mit Zuckerstreusel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 190.0,
+        "protein": 2.6,
+        "fat": 18.3,
+        "satFat": 11.5,
+        "carbs": 4.5,
+        "sugar": 4.5,
+        "salt": 0.1
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Kokos-Ananas-Joghurt",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 161.0,
+        "protein": 5.2,
+        "fat": 6.3,
+        "satFat": 4.7,
+        "carbs": 20.4,
+        "sugar": 18.7,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Bunte Quinoa-Kichererbsen-Pfanne mit Pastinaken, Kürbis, Bohnen und Erbsen",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.65,
+        "staff": 5.3,
+        "guest": 6.95
+       },
+       "nutrition": {
+        "kcal": 457.0,
+        "protein": 17.9,
+        "fat": 54.2,
+        "satFat": 1.3,
+        "carbs": 66.3,
+        "sugar": 9.4,
+        "salt": 2.7
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": []
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Mac and Cheese - Makkaroni-Käse-Auflauf mit Jalapenos",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.0,
+        "staff": 5.8,
+        "guest": 7.6
+       },
+       "nutrition": {
+        "kcal": 1050.0,
+        "protein": 48.5,
+        "fat": 56.8,
+        "satFat": 31.3,
+        "carbs": 88.6,
+        "sugar": 8.2,
+        "salt": 2.3
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "24",
+        "27",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Gebackenes Putenschnitzel mit Country Cubes",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 699.0,
+        "protein": 0.0,
+        "fat": 29.0,
+        "satFat": 3.7,
+        "carbs": 73.4,
+        "sugar": 3.0,
+        "salt": 0.0
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "1",
+        "3",
+        "14",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Schoko-Minz Creme mit After Eight",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 34.0,
+        "protein": 0.0,
+        "fat": 1.3,
+        "satFat": 0.0,
+        "carbs": 0.0,
+        "sugar": 0.0,
+        "salt": 0.0
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "18",
+        "23",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
     }
    ]
   },
@@ -53,12 +350,309 @@
     {
      "date": "2027-01-01",
      "items": []
+    },
+    {
+     "date": "2027-01-04",
+     "items": []
+    },
+    {
+     "date": "2027-01-05",
+     "items": []
+    },
+    {
+     "date": "2027-01-06",
+     "items": []
+    },
+    {
+     "date": "2027-01-07",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Sri-Lanka-Curry-Bowl mit roten Linsen, Gemüse, Kokosmilch und Basmatireis",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.3,
+        "staff": 4.8,
+        "guest": 6.3
+       },
+       "nutrition": {
+        "kcal": 597.0,
+        "protein": 21.9,
+        "fat": 9.7,
+        "satFat": 3.7,
+        "carbs": 90.0,
+        "sugar": 9.5,
+        "salt": 1.4
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": [
+        "23"
+       ]
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Rote Beete-Gnocchi-Pfanne mit Zucchini, Champignons, Kirschtomaten und Frischkäse",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.1,
+        "staff": 5.95,
+        "guest": 7.8
+       },
+       "nutrition": {
+        "kcal": 658.0,
+        "protein": 13.6,
+        "fat": 17.2,
+        "satFat": 8.6,
+        "carbs": 106.1,
+        "sugar": 16.3,
+        "salt": 5.4
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Backfisch mit Kartoffel-Gurken-Salat, hausgemachte Remoulade",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.65,
+        "staff": 8.2,
+        "guest": 10.75
+       },
+       "nutrition": {
+        "kcal": 797.0,
+        "protein": 27.1,
+        "fat": 55.1,
+        "satFat": 4.8,
+        "carbs": 49.2,
+        "sugar": 8.8,
+        "salt": 6.0
+       },
+       "tags": [
+        "Fisch"
+       ],
+       "allergens": [
+        "2",
+        "9",
+        "14",
+        "24",
+        "27",
+        "35",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Mousse Vanille mit Zuckerstreusel",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 190.0,
+        "protein": 2.6,
+        "fat": 18.3,
+        "satFat": 11.5,
+        "carbs": 4.5,
+        "sugar": 4.5,
+        "salt": 0.1
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "18R",
+        "24"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Kokos-Ananas-Joghurt",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.0,
+        "staff": 1.45,
+        "guest": 1.9
+       },
+       "nutrition": {
+        "kcal": 161.0,
+        "protein": 5.2,
+        "fat": 6.3,
+        "satFat": 4.7,
+        "carbs": 20.4,
+        "sugar": 18.7,
+        "salt": 0.1
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "items": [
+      {
+       "category": "Vegan",
+       "name": "Bunte Quinoa-Kichererbsen-Pfanne mit Pastinaken, Kürbis, Bohnen und Erbsen",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 3.65,
+        "staff": 5.3,
+        "guest": 6.95
+       },
+       "nutrition": {
+        "kcal": 459.0,
+        "protein": 18.0,
+        "fat": 54.3,
+        "satFat": 1.3,
+        "carbs": 66.5,
+        "sugar": 9.7,
+        "salt": 2.7
+       },
+       "tags": [
+        "vegan",
+        "vegetarisch"
+       ],
+       "allergens": []
+      },
+      {
+       "category": "Vegetarisch",
+       "name": "Mac and Cheese - Makkaroni-Käse-Auflauf mit Jalapenos",
+       "info": "",
+       "kind": "main",
+       "prices": {
+        "student": 4.0,
+        "staff": 5.8,
+        "guest": 7.6
+       },
+       "nutrition": {
+        "kcal": 1050.0,
+        "protein": 48.5,
+        "fat": 56.8,
+        "satFat": 31.3,
+        "carbs": 88.6,
+        "sugar": 8.2,
+        "salt": 2.0
+       },
+       "tags": [
+        "vegetarisch"
+       ],
+       "allergens": [
+        "1",
+        "24",
+        "27",
+        "34W"
+       ]
+      },
+      {
+       "category": "Fleisch + Fisch",
+       "name": "Gebackenes Putenschnitzel mit Country Cubes",
+       "info": "Bestellen Sie hier",
+       "kind": "main",
+       "prices": {
+        "student": 5.35,
+        "staff": 7.8,
+        "guest": 10.2
+       },
+       "nutrition": {
+        "kcal": 699.0,
+        "protein": 0.0,
+        "fat": 29.0,
+        "satFat": 3.7,
+        "carbs": 73.4,
+        "sugar": 3.0,
+        "salt": 0.0
+       },
+       "tags": [
+        "Geflügel"
+       ],
+       "allergens": [
+        "1",
+        "3",
+        "14",
+        "34W"
+       ]
+      },
+      {
+       "category": "Dessert",
+       "name": "Schoko-Minz Creme mit After Eight",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": 1.2,
+        "staff": 1.75,
+        "guest": 2.3
+       },
+       "nutrition": {
+        "kcal": 34.0,
+        "protein": 0.0,
+        "fat": 1.3,
+        "satFat": 0.0,
+        "carbs": 0.0,
+        "sugar": 0.0,
+        "salt": 0.0
+       },
+       "tags": [],
+       "allergens": [
+        "1",
+        "18",
+        "23",
+        "24"
+       ]
+      },
+      {
+       "category": "BEILAGEN / TAGESSALAT / TAGESGEMüSE",
+       "name": "siehe Auswahl vor Ort",
+       "info": "",
+       "kind": "side",
+       "prices": {
+        "student": null,
+        "staff": null,
+        "guest": null
+       },
+       "nutrition": null,
+       "tags": [],
+       "allergens": []
+      }
+     ]
     }
    ]
   }
  ],
  "stats": {
-  "items": 0,
+  "items": 22,
   "errors": 0
  }
 }
